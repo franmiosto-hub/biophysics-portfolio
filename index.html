@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fran Miočić-Stošić — Computational Biophysics Portfolio</title>
 <meta name="description" content="Project notebooks in protein–RNA interactions, molecular dynamics, and binding thermodynamics.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230e1518'/><path d='M4 26C14 26 16 6 28 6' stroke='%23e23b2e' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fran Miočić-Stošić — Computational Biophysics Portfolio">
+<meta property="og:description" content="Project notebooks in protein–RNA interactions, molecular dynamics, and binding thermodynamics.">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -105,7 +110,7 @@ footer{padding:26px 0 40px;font-family:var(--mono);font-size:11.5px;color:var(--
 </head>
 <body>
 <div class="topbar"><div class="wrap">
-  <span class="brandmark">Fran Miocic-Stosic</span>
+  <span class="brandmark">Fran Miočić-Stošić</span>
   <nav class="navlinks">
     <a href="#work">projects</a><a href="#about">about</a>
     <a id="repo-link" href="#" target="_blank" rel="noopener noreferrer">repository</a>
@@ -157,8 +162,8 @@ footer{padding:26px 0 40px;font-family:var(--mono);font-size:11.5px;color:var(--
 
 <section class="about" id="about"><div class="wrap">
   <p class="eyebrow">About</p>
-  <h2>Fran Miočić-Stošić </h2>
-  <p>Researcher in bioinformatics and biophysics working at the interface of experiment and computation, peptide-array assays, MD simulations, and quantitative binding analysis. Open to roles where messy data needs turning into clear, reproducible results. Some of the code here was made in collaboration, parts of code were omitted due to unpublished data/protocoles</p>
+  <h2>Fran Miočić-Stošić</h2>
+  <p>Researcher in bioinformatics and biophysics working at the interface of experiment and computation, peptide-array assays, MD simulations, and quantitative binding analysis. Open to roles where messy data needs turning into clear, reproducible results. Some of this code was developed in collaboration, and parts were omitted because they involve unpublished data or protocols.</p>
   <div class="contact">
     <a href="mailto:fran.mio.sto@gmail.com">✉ fran.mio.sto@gmail.com</a>
     <a id="gh-btn" href="${REPO}">↗ GitHub</a>
@@ -173,10 +178,13 @@ footer{padding:26px 0 40px;font-family:var(--mono);font-size:11.5px;color:var(--
 
 <script>
 const DATA = {"domains": [{"code": "PM", "file": "01_peptide_microarray_binding_analysis.ipynb", "label": "Peptide microarray analysis of protein–RNA binding", "blurb": "End-to-end pipeline from raw GenePix scans to per-residue RNA-binding contribution scales via non-negative least squares.", "tags": ["NumPy", "SciPy lsq", "pandas", "seaborn", "GenePix"], "num": "01", "notebooks": [{"name": "§1", "title": "Parse a .gal peptide library", "desc": "Extract the peptide identities laid out on the microarray."}, {"name": "§2", "title": "Chip additive-scale deconvolution", "desc": "Aggregate dual-channel fluorescence and fit an additive per-residue model."}, {"name": "§3", "title": "Rebuild human-readable scales table", "desc": "Export the derived scales as a readable table."}, {"name": "§4", "title": "Binding-scale visualisation", "desc": "Grouped plots and heatmaps of the derived scales."}, {"name": "§5", "title": "Target-specific array plots", "desc": "Per-target summaries with regressions and statistics."}, {"name": "§6", "title": "Homopolymer binding bar plot", "desc": "Compare G10/A10/C10/U10 binding with error bars."}]}, {"code": "BT", "file": "02_binding_thermodynamics_and_curves.ipynb", "label": "Binding thermodynamics & curve modelling", "blurb": "Fraction-bound simulations, theoretical NMR titration curves, and ΔG→Kd conversion from published values.", "tags": ["SciPy", "matplotlib", "thermodynamics", "pandas"], "num": "02", "notebooks": [{"name": "§1", "title": "Fraction bound vs. Kd", "desc": "Sweep Kd and solve the 1:1 equilibrium across concentration regimes."}, {"name": "§2", "title": "Theoretical binding curves for NMR", "desc": "Fraction-bound/shift curves across association constants."}, {"name": "§3", "title": "Literature ΔG → Kd conversion", "desc": "Convert published per-residue free energies to Kd."}, {"name": "§4", "title": "Correlation of approximation methods", "desc": "Compare dielectric / DNMP / excluded-volume estimates."}]}, {"code": "MD", "file": "03_molecular_dynamics_analysis.ipynb", "label": "Molecular dynamics & free-energy analysis", "blurb": "GROMACS post-processing: time-series observables, protein–RNA contact maps, free-energy matrices, BAR convergence, and EDS alchemical topologies.", "tags": ["GROMACS", ".xvg", "SMArt", "BAR", "seaborn"], "num": "03", "notebooks": [{"name": "§1", "title": "GROMACS .xvg time-series", "desc": "Load and plot simulation observables over time."}, {"name": "§2", "title": "Protein–RNA distance matrix", "desc": "Render a distance/contact map from a matrix .xvg."}, {"name": "§3", "title": "Simulation matrix heatmap", "desc": "Pairwise free-energy / distance matrix as a heatmap."}, {"name": "§4", "title": "BAR free-energy convergence", "desc": "Assess convergence of alchemical BAR estimates."}, {"name": "§5", "title": "EDS alchemical topology conversion", "desc": "Build EDS topologies with the SMArt library (needs SMArt env)."}]}, {"code": "SS", "file": "04_sequence_structure_utilities.ipynb", "label": "Sequence, structure & data-visualisation utilities", "blurb": "Assorted smaller analyses: IUPred2 disorder profiles, amino-acid van der Waals volumes, and annotated heatmaps of tabular NMR data.", "tags": ["Biopython", "IUPred2", "matplotlib", "seaborn"], "num": "04", "notebooks": [{"name": "§1", "title": "IUPred2 disorder profile", "desc": "Plot intrinsic-disorder prediction along a sequence."}, {"name": "§2", "title": "Amino-acid van der Waals volumes", "desc": "Compute residue volumes from Bondi atomic radii."}, {"name": "§3", "title": "NMR data heatmaps", "desc": "Format tabular NMR values into annotated heatmaps."}]}, {"code": "ST", "file": "05_phd_survey_wellbeing_analysis.ipynb", "label": "PhD-student wellbeing survey analysis", "blurb": "A standalone statistics project: scoring PHQ-9 / GAD-7 questionnaires and comparing groups. (Survey data intentionally excluded.)", "tags": ["pandas", "NumPy", "PHQ-9 / GAD-7"], "num": "05", "notebooks": [{"name": "§1", "title": "Questionnaire scoring & group comparison", "desc": "Score PHQ-9/GAD-7 from survey exports and compare groups."}]}, {"code": "FM", "file": "06_fus_protein_rna_md_analysis.ipynb", "label": "FUS protein–RNA molecular dynamics analysis", "blurb": "Full GROMACS post-processing pipeline and MDAnalysis-based structural analysis for FUS–RNA simulations: trajectory handling, RMSD/RMSF/Rg plotting, distance maps, contact counting, and contact-frequency heatmaps.", "tags": ["GROMACS", "MDAnalysis", "Bash", "matplotlib", "pandas"], "num": "06", "notebooks": [{"name": "§1", "title": "GROMACS trajectory post-processing", "desc": "Trajectory centering, fitting, energy extraction, gyration, and RMSD via gmx tools."}, {"name": "§2", "title": "Simulation observable plotting", "desc": "Plot .xvg outputs: RMSD, RMSF, radius of gyration, energy."}, {"name": "§3", "title": "Protein–RNA distance map", "desc": "MDAnalysis Cα–C1' distance matrix rendered as a heatmap."}, {"name": "§4", "title": "Contact counting over trajectory", "desc": "Time-series of protein–RNA contacts within a cutoff."}, {"name": "§5", "title": "Residue-level contact frequency heatmap", "desc": "Per-residue contact frequencies as an annotated heatmap."}]}], "total": 24, "projects": 6};
-const REPO = "franmiosto-hub/biophysics-portfolio";  // set to "githubuser/reponame" after pushing to render notebooks via nbviewer
+const REPO = "franmiosto-hub/biophysics-portfolio";
 
 function nbHref(file, sec){
-if(REPO){ return `https://github.com/${REPO}/blob/main/${file}`; }  return `./${file}`;
+  if(!REPO) return `./${file}`;
+  // section links: nbviewer honours #secN anchors; whole notebook: GitHub
+  return sec ? `https://nbviewer.org/github/${REPO}/blob/main/${file}#sec${sec}`
+             : `https://github.com/${REPO}/blob/main/${file}`;
 }
 
 const ribbon=document.getElementById('ribbon');
