@@ -2,7 +2,7 @@
 
 Research scripts, consolidated into **6 project notebooks** covering **24 analyses** across protein–RNA interactions, molecular dynamics, binding thermodynamics, and quantitative data analysis. Originally Google Colab notebooks; organised by project, cleaned for readability, de-identified, and pruned of unused or broken scripts.
 
-> 🔬 **Live page:** [live page](https://franmiosto-hub.github.io/biophysics-portfolio/)
+> 🔬 **Live page:** [franmiosto-hub.github.io/biophysics-portfolio](https://franmiosto-hub.github.io/biophysics-portfolio/) · **Profile & projects:** [franmiosto-hub.github.io/Portfolio_FMS](https://franmiosto-hub.github.io/Portfolio_FMS/)
 
 ## Projects
 
@@ -14,20 +14,21 @@ Research scripts, consolidated into **6 project notebooks** covering **24 analys
 | 04 | [Sequence, structure & data-visualisation utilities](./04_sequence_structure_utilities.ipynb) | 3 | Assorted smaller analyses: IUPred2 disorder profiles, amino-acid van der Waals volumes, and annotated heatmaps of tabular NMR data. |
 | 05 | [PhD-student wellbeing survey analysis](./05_phd_survey_wellbeing_analysis.ipynb) | 1 | A standalone statistics project: scoring PHQ-9 / GAD-7 questionnaires and comparing groups. (Survey data intentionally excluded.) |
 | 06 | [FUS protein–RNA molecular dynamics analysis](./06_fus_protein_rna_md_analysis.ipynb) | 5 | GROMACS post-processing pipeline and MDAnalysis-based structural analysis (distance maps, contact counting, contact-frequency heatmaps) for FUS–RNA simulations. |
+
 ## Repository layout
 ```
-portfolio/
+biophysics-portfolio/
 ├── 01_peptide_microarray_binding_analysis.ipynb
 ├── 02_binding_thermodynamics_and_curves.ipynb
 ├── 03_molecular_dynamics_analysis.ipynb
 ├── 04_sequence_structure_utilities.ipynb
 ├── 05_phd_survey_wellbeing_analysis.ipynb
 ├── 06_fus_protein_rna_md_analysis.ipynb
-├── data/topology_files/   # example GROMACS/EDS .itp inputs
+├── data/topology_files/   # example EDS .itp topologies (see its README)
 ├── index.html             # themed landing page
 ├── README.md
 ├── requirements.txt
-└── SETUP_GITHUB.md
+└── LICENSE             # MIT
 ```
 
 

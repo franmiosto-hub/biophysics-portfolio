@@ -1,0 +1,14 @@
+# raw / unpublished data
+*.csv
+*.xlsx
+*.gal
+*.xvg
+*.xtc
+*.trr
+*.tpr
+*.edr
+
+# notebooks / OS
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
